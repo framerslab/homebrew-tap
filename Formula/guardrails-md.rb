@@ -1,20 +1,20 @@
 class GuardrailsMd < Formula
   desc "Deterministic GUARDS.md 1.0 CLI alias (guardrails-md)"
   homepage "https://www.guards.md/"
-  version "1.3.6"
+  version "1.3.8"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/framerslab/guards.md/releases/download/v1.3.6/guards-md-v1.3.6-aarch64-apple-darwin.tar.gz"
-      sha256 "ccec9bfb34ea7dc596b4220469ec3f7dba162b716bd699c746b5f11004ddd906"
+      url "https://github.com/framerslab/guards.md/releases/download/v1.3.8/guards-md-v1.3.8-aarch64-apple-darwin.tar.gz"
+      sha256 "98b300b89953d1c957038550909893cee02c9e8651fd84e548b5f172385549db"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/framerslab/guards.md/releases/download/v1.3.6/guards-md-v1.3.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "48bc28eef636336e01ef2e9c5e995b6caaaf08502a7692cf0a9f162f8a494caa"
+      url "https://github.com/framerslab/guards.md/releases/download/v1.3.8/guards-md-v1.3.8-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5dccf8215bf56454c9b024cc46c131c8d0f323c8799d47b824febcd182966e7a"
     end
   end
 
@@ -23,6 +23,6 @@ class GuardrailsMd < Formula
   end
 
   test do
-    assert_match "1.3.6", shell_output("#{bin}/guardrails-md --version")
+    assert_match "1.3.8", shell_output("#{bin}/guardrails-md --version")
   end
 end
