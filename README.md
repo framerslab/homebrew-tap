@@ -11,7 +11,7 @@ This installs two programs. `guards-md` checks a `GUARDS.md` for mistakes and ta
 Neither sets up a coding agent. For Claude Code, Codex, OpenCode and others, run this at the top of your repository (it needs Node 18 or newer):
 
 ```bash
-npx guards-md init --hooks
+npx guards-md@latest init --hooks
 ```
 
 Apache-2.0. The code is in [framerslab/guards.md](https://github.com/framerslab/guards.md).
