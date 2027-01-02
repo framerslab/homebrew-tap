@@ -1,20 +1,20 @@
 class McpGuards < Formula
   desc "Deterministic GUARDS.md 1.0 stdio MCP firewall server"
   homepage "https://www.guards.md/"
-  version "1.6.1"
+  version "1.6.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/framerslab/guards.md/releases/download/v1.6.1/guards-md-v1.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "58f54419fbe09a53bde92e3b53633f814ca8bdc9473924535a9251a9f9edcc8f"
+      url "https://github.com/framerslab/guards.md/releases/download/v1.6.2/guards-md-v1.6.2-aarch64-apple-darwin.tar.gz"
+      sha256 "9d46ee49379000d456598ef4341a4aff7bf3352d23acf486eaa1eb2986c16936"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/framerslab/guards.md/releases/download/v1.6.1/guards-md-v1.6.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "03b05fb34d53860af64ffe3a2ed2f7f53ab5e61ad4db62f862e22df60cd0323a"
+      url "https://github.com/framerslab/guards.md/releases/download/v1.6.2/guards-md-v1.6.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5dbc66df4f3375d87d5a64b38f7babf4dac83c29d83194f29c01c5b6d586f02a"
     end
   end
 
@@ -23,6 +23,6 @@ class McpGuards < Formula
   end
 
   test do
-    assert_match "1.6.1", shell_output("#{bin}/mcp-guards --version")
+    assert_match "1.6.2", shell_output("#{bin}/mcp-guards --version")
   end
 end
